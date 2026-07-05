@@ -1,0 +1,41 @@
+.editorial {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 0;
+  min-height: 88vh;
+}
+
+.edit-img {
+  background:
+    radial-gradient(90% 70% at 30% 24%, rgba(255,255,255,.22) 0%, rgba(255,255,255,0) 50%),
+    linear-gradient(145deg, #B9AF9F 0%, #938877 46%, #5F564B 100%);
+}
+
+.edit-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(40px, 7vw, 110px);
+  background: var(--alabaster-2);
+}
+.edit-eyebrow { margin-bottom: 26px; }
+
+.edit-title {
+  font-weight: 400;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  line-height: 1.08;
+  margin-bottom: 26px;
+}
+
+.edit-body {
+  color: var(--sable);
+  opacity: .78;
+  max-width: 44ch;
+  margin-bottom: 34px;
+  font-size: 1.02rem;
+}
+
+@media (max-width: 900px) {
+  .editorial { grid-template-columns: 1fr; }
+  .edit-img { min-height: 60vh; }
+}

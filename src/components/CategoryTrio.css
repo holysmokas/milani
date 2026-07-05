@@ -1,0 +1,40 @@
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); }
+
+.cat {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.cat .fill {
+  position: absolute;
+  inset: 0;
+  transition: transform 1.1s cubic-bezier(.2, .8, .2, 1);
+}
+.cat:hover .fill { transform: scale(1.05); }
+.cat::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(28,25,23,.5), rgba(28,25,23,0) 55%);
+}
+
+.cat-1 .fill { background: linear-gradient(160deg, #C4BBAB, #7C7264 78%, #4B443A); }
+.cat-2 .fill { background: linear-gradient(160deg, #CFC7B9, #948A79 78%, #57503F); }
+.cat-3 .fill { background: linear-gradient(160deg, #BDB4A6, #867C6D 78%, #48423A); }
+
+.cat-label { position: relative; z-index: 2; color: var(--alabaster); }
+.cat-label .num { font-size: .68rem; letter-spacing: .28em; opacity: .75; }
+.cat-label h3 {
+  font-weight: 400;
+  font-size: 2rem;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .trio { grid-template-columns: 1fr; }
+  .cat { height: 56vh; }
+}

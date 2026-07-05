@@ -1,0 +1,20 @@
+.ethos {
+  background: var(--sable-soft);
+  color: var(--alabaster);
+  padding: clamp(90px, 14vw, 180px) 40px;
+  text-align: center;
+}
+.ethos-eyebrow { color: var(--brass); margin-bottom: 34px; }
+
+.ethos-line {
+  font-weight: 400;
+  font-size: clamp(1.6rem, 3.4vw, 2.9rem);
+  line-height: 1.32;
+  max-width: 24ch;
+  margin: 0 auto;
+}
+.ethos-line em { font-style: italic; color: var(--taupe-light); }
+
+@media (max-width: 900px) {
+  .ethos { padding-left: 22px; padding-right: 22px; }
+}
